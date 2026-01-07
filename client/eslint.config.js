@@ -21,10 +21,12 @@ export default defineConfig(
     languageOptions: { globals: { ...globals.browser, ...globals.node } },
 
     rules: {
-      "no-undef": 'error',
-      "no-unused-vars": 'off',
-      "no-var": "error",
-      'object-curly-spacing': ['error', 'always'],
+      'no-undef': 'error',
+      'no-unused-vars': 'off',
+      'no-var': 'error',
+      'no-duplicate-imports': 'error',
+      'no-unreachable-loop': 'error',
+      'no-use-before-define': 'error',
     }
   },
   {

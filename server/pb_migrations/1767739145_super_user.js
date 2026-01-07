@@ -5,13 +5,13 @@ migrate((app) => {
 
   // note: the values can be eventually loaded via $os.getenv(key)
   // or from a special local config file
-  record.set("email", "coeb@example.com")
+  record.set("email", "example@example.com")
   record.set("password", "1234567890")
 
   app.save(record)
 }, (app) => { // optional revert operation
   try {
-    let record = app.findAuthRecordByEmail("_superusers", "coeb@example.com")
+    let record = app.findAuthRecordByEmail("_superusers", "example@example.com")
     app.delete(record)
   } catch {
     // silent errors (probably already deleted)

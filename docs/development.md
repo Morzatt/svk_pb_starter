@@ -1,5 +1,7 @@
 # Development Environment Setup
 
+(Assuming you've already downloaded Pocketbase's binary and placed it in the `./server/pocketbase` path)
+
 To start a local development enviroment first run Pocketbase's migrations to get the database schema up to date and populate it with any initial data.
 
 `./server/pocketbase migrate up`
