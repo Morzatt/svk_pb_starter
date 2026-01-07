@@ -22,7 +22,7 @@ export default defineConfig(
 
     rules: {
       "no-undef": 'error',
-      "no-unused-vars": 'warn',
+      "no-unused-vars": 'off',
       "no-var": "error",
       'object-curly-spacing': ['error', 'always'],
     }
