@@ -1,0 +1,13 @@
+# Base Composer
+services:
+  sveltekit:
+    build:
+      context: ./client
+
+  pocketbase:
+    build: ./server
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./server/pb_data:/pb/pb_data
+      - ./server/pb_migrations:/pb/pb_migrations

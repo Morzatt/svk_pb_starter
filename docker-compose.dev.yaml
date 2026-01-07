@@ -1,0 +1,10 @@
+# Dev Composer
+services:
+  sveltekit:
+    build:
+      target: development
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./client:/app
+    command: sh -c "npm run dev -- --host 0.0.0.0"

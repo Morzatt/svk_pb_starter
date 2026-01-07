@@ -1,0 +1,23 @@
+# Production Composer
+services:
+  sveltekit:
+    build:
+      target: production
+    ports:
+      - "3000:3000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=3000
+    restart: always
+
+  pocketbase:
+    restart: always
+  #
+  # litestream:
+  #   image: litestream/litestream:latest
+  #   restart: always
+  #   volumes:
+  #     - ./server/pb_data:/data/pb_data
+  #     - ./litestream/litestream.yaml:/etc/litestream.yaml
+  #   command:
+  #     - replicate
